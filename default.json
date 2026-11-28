@@ -4,6 +4,7 @@
     "config:recommended",
     "docker:pinDigests"
   ],
+  "minimumReleaseAge": "7 days",
   "prConcurrentLimit": 15,
   "packageRules": [
     {
