@@ -11,6 +11,12 @@
       "matchUpdateTypes": ["minor", "patch"],
       "matchCurrentVersion": "!/^0/",
       "automerge": true
+    },
+    {
+      "description": "Reusable workflows from repos on this Gitea instance; they don't exist on github.com and should track @main",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["home/**"],
+      "enabled": false
     }
   ]
 }
