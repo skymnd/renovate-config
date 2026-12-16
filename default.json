@@ -17,6 +17,18 @@
       "matchManagers": ["github-actions"],
       "matchPackageNames": ["home/**"],
       "enabled": false
+    },
+    {
+      "description": "These registries provide no release timestamps, so minimumReleaseAge would block their updates forever",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ghcr.io/**", "docker.gitea.com/**"],
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
+    },
+    {
+      "description": "Authentik minor versions are feature releases with migrations; review them manually",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ghcr.io/goauthentik/**"],
+      "automerge": false
     }
   ]
 }
